@@ -1,0 +1,156 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<catalogo_relojes>
+
+    <hombre>
+
+        <reloj>
+            <modelo>Fossil Machine</modelo>
+            <tamano_mm>44</tamano_mm>
+            <precio_euros>199</precio_euros>
+            <movimiento>Cuarzo</movimiento>
+            <pantalla>Analogico</pantalla>
+        </reloj>
+
+        <reloj>
+            <modelo>Fossil Townsman</modelo>
+            <tamano_mm>44</tamano_mm>
+            <precio_euros>279</precio_euros>
+            <movimiento>Automatico</movimiento>
+            <pantalla>Analogico</pantalla>
+        </reloj>
+
+        <reloj>
+            <modelo>Timex Waterbury Heritage Chronograph</modelo>
+            <tamano_mm>39</tamano_mm>
+            <precio_euros>319</precio_euros>
+            <movimiento>Meca-cuarzo</movimiento>
+            <pantalla>Analogico</pantalla>
+        </reloj>
+
+        <reloj>
+            <modelo>Timex Hand-Wound</modelo>
+            <tamano_mm>Por confirmar</tamano_mm>
+            <precio_euros>Por confirmar</precio_euros>
+            <movimiento>Cuerda manual</movimiento>
+            <pantalla>Analogico</pantalla>
+        </reloj>
+
+        <reloj>
+            <modelo>Orient Classic &amp; Simple</modelo>
+            <tamano_mm>Por confirmar</tamano_mm>
+            <precio_euros>Por confirmar</precio_euros>
+            <movimiento>Por confirmar</movimiento>
+            <pantalla>Analogico</pantalla>
+        </reloj>
+
+        <reloj>
+            <modelo>Orient Stretto Day &amp; Night</modelo>
+            <tamano_mm>41.5</tamano_mm>
+            <precio_euros>Por confirmar</precio_euros>
+            <movimiento>Automatico</movimiento>
+            <pantalla>Analogico</pantalla>
+        </reloj>
+
+        <reloj>
+            <modelo>Casio G-Shock GDG-B100-1</modelo>
+            <tamano_mm>Por confirmar</tamano_mm>
+            <precio_euros>219</precio_euros>
+            <movimiento>Cuarzo</movimiento>
+            <pantalla>Digital</pantalla>
+        </reloj>
+
+        <reloj>
+            <modelo>Casio EFR-SE108D-3A</modelo>
+            <tamano_mm>39.9</tamano_mm>
+            <precio_euros>149</precio_euros>
+            <movimiento>Cuarzo</movimiento>
+            <pantalla>Analogico</pantalla>
+        </reloj>
+
+    </hombre>
+
+
+    <unisex>
+
+        <reloj>
+            <modelo>Casio LA670WEA-1</modelo>
+            <tamano_mm>24.6</tamano_mm>
+            <precio_euros>45</precio_euros>
+            <movimiento>Cuarzo</movimiento>
+            <pantalla>Digital</pantalla>
+        </reloj>
+
+        <reloj>
+            <modelo>Casio AQ-230EM-2AEF</modelo>
+            <tamano_mm>29.8</tamano_mm>
+            <precio_euros>Por confirmar</precio_euros>
+            <movimiento>Cuarzo</movimiento>
+            <pantalla>Mixta</pantalla>
+        </reloj>
+
+        <reloj>
+            <modelo>Frederique Constant Classics Manchette</modelo>
+            <tamano_mm>25.7</tamano_mm>
+            <precio_euros>Por confirmar</precio_euros>
+            <movimiento>Cuarzo</movimiento>
+            <pantalla>Analogico</pantalla>
+        </reloj>
+
+    </unisex>
+
+
+    <mujer>
+
+        <reloj>
+            <modelo>Timex Addison</modelo>
+            <tamano_mm>23</tamano_mm>
+            <precio_euros>130</precio_euros>
+            <movimiento>Cuarzo</movimiento>
+            <pantalla>Analogico</pantalla>
+        </reloj>
+
+        <reloj>
+            <modelo>Timex Cavatina</modelo>
+            <tamano_mm>19</tamano_mm>
+            <precio_euros>150</precio_euros>
+            <movimiento>Cuarzo</movimiento>
+            <pantalla>Analogico</pantalla>
+        </reloj>
+
+        <reloj>
+            <modelo>Q Timex Marbella</modelo>
+            <tamano_mm>Por confirmar</tamano_mm>
+            <precio_euros>Por confirmar</precio_euros>
+            <movimiento>Cuarzo</movimiento>
+            <pantalla>Analogico</pantalla>
+        </reloj>
+
+        <reloj>
+            <modelo>Bulova Classic Misc Lady</modelo>
+            <tamano_mm>32</tamano_mm>
+            <precio_euros>219</precio_euros>
+            <movimiento>Cuarzo</movimiento>
+            <pantalla>Analogico</pantalla>
+        </reloj>
+
+        <reloj>
+            <modelo>Bulova Marine Star Lady</modelo>
+            <tamano_mm>32</tamano_mm>
+            <precio_euros>419</precio_euros>
+            <movimiento>Cuarzo</movimiento>
+            <pantalla>Analogico</pantalla>
+        </reloj>
+
+        <reloj>
+            <modelo>Lotus 18967/3 Light Pink</modelo>
+            <tamano_mm>35</tamano_mm>
+            <precio_euros>109</precio_euros>
+            <movimiento>Cuarzo</movimiento>
+            <pantalla>Analogico</pantalla>
+        </reloj>
+
+    </mujer>
+
+</catalogo_relojes>
