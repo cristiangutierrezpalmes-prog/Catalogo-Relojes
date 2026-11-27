@@ -30,31 +30,31 @@
 
         <reloj>
             <modelo>Timex Hand-Wound</modelo>
-            <tamano_mm>Por confirmar</tamano_mm>
-            <precio_euros>Por confirmar</precio_euros>
+            <tamano_mm>34</tamano_mm>
+            <precio_euros>229</precio_euros>
             <movimiento>Cuerda manual</movimiento>
             <pantalla>Analogico</pantalla>
         </reloj>
 
         <reloj>
             <modelo>Orient Classic &amp; Simple</modelo>
-            <tamano_mm>Por confirmar</tamano_mm>
-            <precio_euros>Por confirmar</precio_euros>
-            <movimiento>Por confirmar</movimiento>
+            <tamano_mm>38</tamano_mm>
+            <precio_euros>285</precio_euros>
+            <movimiento>Automatico</movimiento>
             <pantalla>Analogico</pantalla>
         </reloj>
 
         <reloj>
             <modelo>Orient Stretto Day &amp; Night</modelo>
             <tamano_mm>41.5</tamano_mm>
-            <precio_euros>Por confirmar</precio_euros>
+            <precio_euros>395</precio_euros>
             <movimiento>Automatico</movimiento>
             <pantalla>Analogico</pantalla>
         </reloj>
 
         <reloj>
             <modelo>Casio G-Shock GDG-B100-1</modelo>
-            <tamano_mm>Por confirmar</tamano_mm>
+            <tamano_mm>49.6</tamano_mm>
             <precio_euros>219</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Digital</pantalla>
@@ -84,7 +84,7 @@
         <reloj>
             <modelo>Casio AQ-230EM-2AEF</modelo>
             <tamano_mm>29.8</tamano_mm>
-            <precio_euros>Por confirmar</precio_euros>
+            <precio_euros>69,90</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Mixta</pantalla>
         </reloj>
@@ -92,7 +92,7 @@
         <reloj>
             <modelo>Frederique Constant Classics Manchette</modelo>
             <tamano_mm>25.7</tamano_mm>
-            <precio_euros>Por confirmar</precio_euros>
+            <precio_euros>1395</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Analogico</pantalla>
         </reloj>
@@ -120,8 +120,8 @@
 
         <reloj>
             <modelo>Q Timex Marbella</modelo>
-            <tamano_mm>Por confirmar</tamano_mm>
-            <precio_euros>Por confirmar</precio_euros>
+            <tamano_mm>34</tamano_mm>
+            <precio_euros>199</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Analogico</pantalla>
         </reloj>
