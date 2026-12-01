@@ -3,12 +3,37 @@
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta charset="UTF-8">
 <title>Catalogo de relojes</title>
+<style>
+                    body { font-family: Arial, sans-serif; margin: 20px; color: #333; }
+                    h1 { text-align: center; }
+
+                    /* Cada bloque (título + tabla) es una caja de color */
+                    .bloque { padding: 10px 20px 20px; margin-bottom: 30px; border-radius: 10px; border: 2px solid; }
+
+                    table { border-collapse: collapse; width: 100%; background: white; }
+                    th, td { padding: 6px 10px; text-align: center; border: 1px solid #ccc; }
+                    td img { width: 80px; height: 80px; object-fit: contain; }
+
+                    /* HOMBRE: azul suave */
+                    .hombre { background: #e3eefa; border-color: #9dbde3; }
+                    .hombre th { background: #b9d3f0; }
+
+                    /* UNISEX: violeta suave */
+                    .unisex { background: #eee4f7; border-color: #bba3dc; }
+                    .unisex th { background: #d4c2ec; }
+
+                    /* MUJER: rojo suave */
+                    .mujer { background: #fbe4e4; border-color: #e5a5a5; }
+                    .mujer th { background: #f2bcbc; }
+                </style>
 </head>
 <body>
 <h1>CATALOGO DE RELOJES</h1>
+<div class="bloque hombre">
 <h2>HOMBRE</h2>
-<table border="1">
+<table>
 <tr>
+<th>Foto</th>
 <th>Modelo</th>
 <th>Tamaño (mm)</th>
 <th>Precio (€)</th>
@@ -16,6 +41,7 @@
 <th>Pantalla</th>
 </tr>
 <tr>
+<td><img src="img/fossil-machine.jpg" alt="Fossil Machine"></td>
 <td>Fossil Machine</td>
 <td>44</td>
 <td>199</td>
@@ -23,6 +49,7 @@
 <td>Analogico</td>
 </tr>
 <tr>
+<td><img src="img/fossil-townsman.jpg" alt="Fossil Townsman"></td>
 <td>Fossil Townsman</td>
 <td>44</td>
 <td>279</td>
@@ -30,6 +57,7 @@
 <td>Analogico</td>
 </tr>
 <tr>
+<td><img src="img/timex-waterbury.jpg" alt="Timex Waterbury Heritage Chronograph"></td>
 <td>Timex Waterbury Heritage Chronograph</td>
 <td>39</td>
 <td>319</td>
@@ -37,34 +65,39 @@
 <td>Analogico</td>
 </tr>
 <tr>
+<td><img src="img/Timex-hand-wound.jpg" alt="Timex Hand-Wound"></td>
 <td>Timex Hand-Wound</td>
-<td>Por confirmar</td>
-<td>Por confirmar</td>
+<td>34</td>
+<td>229</td>
 <td>Cuerda manual</td>
 <td>Analogico</td>
 </tr>
 <tr>
+<td><img src="img/Orient-Classic-Simple.jpg" alt="Orient Classic &amp; Simple"></td>
 <td>Orient Classic &amp; Simple</td>
-<td>Por confirmar</td>
-<td>Por confirmar</td>
-<td>Por confirmar</td>
-<td>Analogico</td>
-</tr>
-<tr>
-<td>Orient Stretto Day &amp; Night</td>
-<td>41.5</td>
-<td>Por confirmar</td>
+<td>38</td>
+<td>285</td>
 <td>Automatico</td>
 <td>Analogico</td>
 </tr>
 <tr>
+<td><img src="img/Orient-Stretto-Day-Night.jpg" alt="Orient Stretto Day &amp; Night"></td>
+<td>Orient Stretto Day &amp; Night</td>
+<td>41.5</td>
+<td>395</td>
+<td>Automatico</td>
+<td>Analogico</td>
+</tr>
+<tr>
+<td><img src="img/GDG-B100-1A5.jpg" alt="Casio G-Shock GDG-B100-1"></td>
 <td>Casio G-Shock GDG-B100-1</td>
-<td>Por confirmar</td>
+<td>49.6</td>
 <td>219</td>
 <td>Cuarzo</td>
 <td>Digital</td>
 </tr>
 <tr>
+<td><img src="img/Casio-EFR-SE108D-3A.jpg" alt="Casio EFR-SE108D-3A"></td>
 <td>Casio EFR-SE108D-3A</td>
 <td>39.9</td>
 <td>149</td>
@@ -72,9 +105,12 @@
 <td>Analogico</td>
 </tr>
 </table>
+</div>
+<div class="bloque unisex">
 <h2>UNISEX</h2>
-<table border="1">
+<table>
 <tr>
+<th>Foto</th>
 <th>Modelo</th>
 <th>Tamaño (mm)</th>
 <th>Precio (€)</th>
@@ -82,6 +118,7 @@
 <th>Pantalla</th>
 </tr>
 <tr>
+<td><img src="img/Casio-LA670WEA-1.jpg" alt="Casio LA670WEA-1"></td>
 <td>Casio LA670WEA-1</td>
 <td>24.6</td>
 <td>45</td>
@@ -89,23 +126,28 @@
 <td>Digital</td>
 </tr>
 <tr>
+<td><img src="img/casio-AQ.jpg" alt="Casio AQ-230EM-2AEF"></td>
 <td>Casio AQ-230EM-2AEF</td>
 <td>29.8</td>
-<td>Por confirmar</td>
+<td>69.90</td>
 <td>Cuarzo</td>
 <td>Mixta</td>
 </tr>
 <tr>
+<td><img src="img/Frederique-Constant.jpg" alt="Frederique Constant Classics Manchette"></td>
 <td>Frederique Constant Classics Manchette</td>
 <td>25.7</td>
-<td>Por confirmar</td>
+<td>1395</td>
 <td>Cuarzo</td>
 <td>Analogico</td>
 </tr>
 </table>
+</div>
+<div class="bloque mujer">
 <h2>MUJER</h2>
-<table border="1">
+<table>
 <tr>
+<th>Foto</th>
 <th>Modelo</th>
 <th>Tamaño (mm)</th>
 <th>Precio (€)</th>
@@ -113,6 +155,7 @@
 <th>Pantalla</th>
 </tr>
 <tr>
+<td><img src="img/Timex-Addison.jpg" alt="Timex Addison"></td>
 <td>Timex Addison</td>
 <td>23</td>
 <td>130</td>
@@ -120,6 +163,7 @@
 <td>Analogico</td>
 </tr>
 <tr>
+<td><img src="img/Timex-Cavatina.jpg" alt="Timex Cavatina"></td>
 <td>Timex Cavatina</td>
 <td>19</td>
 <td>150</td>
@@ -127,13 +171,15 @@
 <td>Analogico</td>
 </tr>
 <tr>
+<td><img src="img/Timex-Q-Marbella.jpg" alt="Q Timex Marbella"></td>
 <td>Q Timex Marbella</td>
-<td>Por confirmar</td>
-<td>Por confirmar</td>
+<td>34</td>
+<td>199</td>
 <td>Cuarzo</td>
 <td>Analogico</td>
 </tr>
 <tr>
+<td><img src="img/Bulova-Classic-Misc-Lady.jpg" alt="Bulova Classic Misc Lady"></td>
 <td>Bulova Classic Misc Lady</td>
 <td>32</td>
 <td>219</td>
@@ -141,6 +187,7 @@
 <td>Analogico</td>
 </tr>
 <tr>
+<td><img src="img/Bulova-Marine-Star-Lady.jpg" alt="Bulova Marine Star Lady"></td>
 <td>Bulova Marine Star Lady</td>
 <td>32</td>
 <td>419</td>
@@ -148,6 +195,7 @@
 <td>Analogico</td>
 </tr>
 <tr>
+<td><img src="img/lotus18967-light-pink.jpg" alt="Lotus 18967/3 Light Pink"></td>
 <td>Lotus 18967/3 Light Pink</td>
 <td>35</td>
 <td>109</td>
@@ -155,5 +203,6 @@
 <td>Analogico</td>
 </tr>
 </table>
+</div>
 </body>
 </html>

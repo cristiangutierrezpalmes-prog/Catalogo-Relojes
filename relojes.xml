@@ -10,6 +10,7 @@
             <precio_euros>199</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Analogico</pantalla>
+            <imagen>img/fossil-machine.jpg</imagen>
         </reloj>
 
         <reloj>
@@ -18,6 +19,7 @@
             <precio_euros>279</precio_euros>
             <movimiento>Automatico</movimiento>
             <pantalla>Analogico</pantalla>
+            <imagen>img/fossil-townsman.jpg</imagen>
         </reloj>
 
         <reloj>
@@ -26,6 +28,7 @@
             <precio_euros>319</precio_euros>
             <movimiento>Meca-cuarzo</movimiento>
             <pantalla>Analogico</pantalla>
+            <imagen>img/timex-waterbury.jpg</imagen>
         </reloj>
 
         <reloj>
@@ -34,6 +37,7 @@
             <precio_euros>229</precio_euros>
             <movimiento>Cuerda manual</movimiento>
             <pantalla>Analogico</pantalla>
+            <imagen>img/Timex-hand-wound.jpg</imagen>
         </reloj>
 
         <reloj>
@@ -42,6 +46,7 @@
             <precio_euros>285</precio_euros>
             <movimiento>Automatico</movimiento>
             <pantalla>Analogico</pantalla>
+            <imagen>img/Orient-Classic-Simple.jpg</imagen>
         </reloj>
 
         <reloj>
@@ -50,6 +55,7 @@
             <precio_euros>395</precio_euros>
             <movimiento>Automatico</movimiento>
             <pantalla>Analogico</pantalla>
+            <imagen>img/Orient-Stretto-Day-Night.jpg</imagen>
         </reloj>
 
         <reloj>
@@ -58,6 +64,7 @@
             <precio_euros>219</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Digital</pantalla>
+            <imagen>img/GDG-B100-1A5.jpg</imagen>
         </reloj>
 
         <reloj>
@@ -66,6 +73,7 @@
             <precio_euros>149</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Analogico</pantalla>
+            <imagen>img/Casio-EFR-SE108D-3A.jpg</imagen>
         </reloj>
 
     </hombre>
@@ -79,14 +87,16 @@
             <precio_euros>45</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Digital</pantalla>
+            <imagen>img/Casio-LA670WEA-1.jpg</imagen>
         </reloj>
 
         <reloj>
             <modelo>Casio AQ-230EM-2AEF</modelo>
             <tamano_mm>29.8</tamano_mm>
-            <precio_euros>69,90</precio_euros>
+            <precio_euros>69.90</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Mixta</pantalla>
+            <imagen>img/casio-AQ.jpg</imagen>
         </reloj>
 
         <reloj>
@@ -95,6 +105,7 @@
             <precio_euros>1395</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Analogico</pantalla>
+            <imagen>img/Frederique-Constant.jpg</imagen>
         </reloj>
 
     </unisex>
@@ -108,6 +119,7 @@
             <precio_euros>130</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Analogico</pantalla>
+            <imagen>img/Timex-Addison.jpg</imagen>
         </reloj>
 
         <reloj>
@@ -116,6 +128,7 @@
             <precio_euros>150</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Analogico</pantalla>
+            <imagen>img/Timex-Cavatina.jpg</imagen>
         </reloj>
 
         <reloj>
@@ -124,6 +137,7 @@
             <precio_euros>199</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Analogico</pantalla>
+            <imagen>img/Timex-Q-Marbella.jpg</imagen>
         </reloj>
 
         <reloj>
@@ -132,6 +146,7 @@
             <precio_euros>219</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Analogico</pantalla>
+            <imagen>img/Bulova-Classic-Misc-Lady.jpg</imagen>
         </reloj>
 
         <reloj>
@@ -140,6 +155,7 @@
             <precio_euros>419</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Analogico</pantalla>
+            <imagen>img/Bulova-Marine-Star-Lady.jpg</imagen>
         </reloj>
 
         <reloj>
@@ -148,6 +164,7 @@
             <precio_euros>109</precio_euros>
             <movimiento>Cuarzo</movimiento>
             <pantalla>Analogico</pantalla>
+            <imagen>img/lotus18967-light-pink.jpg</imagen>
         </reloj>
 
     </mujer>
